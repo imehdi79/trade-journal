@@ -1,0 +1,47 @@
+{
+  "name": "trade-journal",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The intake of a trading journal: MetaTrader 5 deals counted once and on the right day, and USDT payments checked by transaction hash.",
+  "author": "Mehdi Rezaei",
+  "contributors": [
+    "Mehdi Rezaei (https://github.com/imehdi79)"
+  ],
+  "license": "MIT",
+  "homepage": "https://mehdify.com/trade-journal/",
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "tsx watch api/main.ts",
+    "start:api": "tsx api/main.ts",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@nestjs/common": "^12.7.6",
+    "@nestjs/core": "^12.7.6",
+    "@nestjs/platform-fastify": "^12.7.6",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "tsx": "^4.23.16"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@nestjs/testing": "^12.7.6",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
