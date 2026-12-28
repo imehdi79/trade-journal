@@ -55,12 +55,12 @@ export function App() {
   const off = outcome.simple - outcome.terminal;
 
   const toggle = (id: Event, look: number) => {
-    const next = new Set(on);
-    if (!next.delete(id)) {
-      next.add(id);
-      setSelected(id === 'midnight' && rule === 'server' ? 17 : look);
-    }
-    setOn(next);
+    if (!on.has(id)) setSelected(id === 'midnight' && rule === 'server' ? 17 : look);
+    setOn((before) => {
+      const next = new Set(before);
+      if (!next.delete(id)) next.add(id);
+      return next;
+    });
   };
 
   return (
